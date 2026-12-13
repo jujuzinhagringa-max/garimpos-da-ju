@@ -1,0 +1,103 @@
+# Configuração da área admin (Decap CMS)
+backend:
+  name: github
+  repo: jujuzinhagringa-max/garimpos-da-ju
+  branch: main
+  commit_messages:
+    update: "Atualizei {{slug}} pelo admin"
+    uploadMedia: "Enviei a foto {{path}}"
+
+locale: pt
+
+media_folder: images
+public_folder: /images
+
+collections:
+  - name: site
+    label: Meu site
+    editor:
+      preview: false
+    files:
+      - name: principal
+        label: Produtos e redes sociais
+        file: content/site.json
+        format: json
+        fields:
+          - label: "@ do topo"
+            name: handle
+            widget: string
+          - label: Título grande
+            name: titulo
+            widget: string
+          - label: Frase embaixo do título
+            name: frase
+            widget: string
+          - label: Link do Instagram
+            name: instagram
+            widget: string
+            required: false
+            hint: "Comece com https:// — deixe vazio para esconder o ícone"
+          - label: Link do TikTok
+            name: tiktok
+            widget: string
+            required: false
+            hint: "Comece com https:// — deixe vazio para esconder o ícone"
+          - label: Produtos
+            name: produtos
+            widget: list
+            label_singular: produto
+            summary: "{{fields.nome}} · {{fields.categoria}}"
+            hint: "Arraste para mudar a ordem em que aparecem no site"
+            fields:
+              - label: Nome do produto
+                name: nome
+                widget: string
+              - label: Categoria
+                name: categoria
+                widget: string
+                hint: "Ex.: Cuidados, Moda, Casa. Produtos com o mesmo nome de categoria ficam juntos no filtro"
+              - label: Loja
+                name: loja
+                widget: string
+                required: false
+                default: Shopee
+              - label: Foto
+                name: foto
+                widget: image
+                required: false
+                choose_url: false
+              - label: Enquadramento da foto
+                name: enquadramento
+                widget: select
+                default: centro
+                required: false
+                options:
+                  - { label: Centro, value: centro }
+                  - { label: Mais à esquerda, value: esquerda }
+                  - { label: Mais à direita, value: direita }
+              - label: Aproximar a foto
+                name: aproximar
+                widget: boolean
+                default: false
+                required: false
+              - label: Destaque (cartão todo dourado)
+                name: destaque
+                widget: boolean
+                default: false
+                required: false
+              - label: Links
+                name: links
+                widget: list
+                label_singular: link
+                required: false
+                summary: "{{fields.nome}}"
+                hint: "Sem links, o produto aparece com 'Link em breve'"
+                fields:
+                  - label: Nome do botão
+                    name: nome
+                    widget: string
+                    default: Link
+                  - label: Endereço (https://...)
+                    name: url
+                    widget: string
+                    pattern: ["^https://", "O link precisa começar com https://"]

@@ -1,0 +1,60 @@
+{
+  "handle": "@garimposdajuuu",
+  "titulo": "Garimpos da Ju",
+  "frase": "Os melhores garimpos, testados e aprovados. Toque e leve pra casa.",
+  "instagram": "https://www.instagram.com/garimposdajuuu/",
+  "tiktok": "https://www.tiktok.com/@casalpower3",
+  "produtos": [
+    {
+      "nome": "Depilador elétrico",
+      "categoria": "Cuidados",
+      "loja": "Shopee",
+      "foto": "/images/depilador.webp",
+      "enquadramento": "centro",
+      "aproximar": true,
+      "destaque": false,
+      "links": [
+        { "nome": "Link 1", "url": "https://s.shopee.com.br/1BOf3KrUph" },
+        { "nome": "Link 2", "url": "https://s.shopee.com.br/W8yGEHGEU" }
+      ]
+    },
+    {
+      "nome": "Protetor solar",
+      "categoria": "Cuidados",
+      "loja": "Shopee",
+      "foto": "/images/protetor.webp",
+      "enquadramento": "esquerda",
+      "aproximar": true,
+      "destaque": false,
+      "links": [
+        { "nome": "Link 1", "url": "https://s.shopee.com.br/9fNDBJCFZi" },
+        { "nome": "Link 2", "url": "https://s.shopee.com.br/9V3mz2poO3" }
+      ]
+    },
+    {
+      "nome": "Regata Suplex Premium",
+      "categoria": "Moda",
+      "loja": "Shopee",
+      "foto": "/images/regata.jpg",
+      "enquadramento": "centro",
+      "aproximar": false,
+      "destaque": false,
+      "links": [
+        { "nome": "Link 1", "url": "https://s.shopee.com.br/1Li5H0VNje" },
+        { "nome": "Link 2", "url": "https://s.shopee.com.br/30qJG8fV6w" }
+      ]
+    },
+    {
+      "nome": "Calça pantalona",
+      "categoria": "Moda",
+      "loja": "Shopee",
+      "foto": "/images/calca.jpg",
+      "enquadramento": "centro",
+      "aproximar": true,
+      "destaque": false,
+      "links": [
+        { "nome": "Link", "url": "https://s.shopee.com.br/5VXeF36J2g" }
+      ]
+    }
+  ]
+}
