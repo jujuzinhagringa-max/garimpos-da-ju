@@ -1,4 +1,4 @@
-# Site simples: não precisa de build, a Netlify só publica os arquivos
+# Site simples: copia os arquivos para a pasta _site, que a Netlify publica
 [build]
-  publish = "."
-  command = "echo Site pronto"
+  publish = "_site"
+  command = 'mkdir -p _site && find . -maxdepth 1 -mindepth 1 ! -name _site ! -name .git ! -name netlify.toml -exec cp -r {} _site/ \;'
