@@ -20,7 +20,7 @@ collections:
     files:
       - name: principal
         label: Produtos e redes sociais
-        file: content/site.json
+        file: site.json
         format: json
         fields:
           - label: "@ do topo"
