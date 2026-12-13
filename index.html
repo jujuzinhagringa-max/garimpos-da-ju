@@ -190,7 +190,7 @@ footer b{color:var(--gold3)}
   render();
  }
 
- fetch("/content/site.json", {cache: "no-cache"})
+ fetch("/site.json", {cache: "no-cache"})
   .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then(montar)
   .catch(() => { list.innerHTML = `<div class="msg"><b>Não deu para carregar os produtos</b><span>Atualize a página em instantes.</span></div>`; });
