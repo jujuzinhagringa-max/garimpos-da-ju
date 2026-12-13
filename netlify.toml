@@ -1,0 +1,4 @@
+# Site simples: não precisa de build, a Netlify só publica os arquivos
+[build]
+  publish = "."
+  command = "echo Site pronto"
