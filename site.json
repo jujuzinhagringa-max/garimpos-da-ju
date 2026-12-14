@@ -14,8 +14,14 @@
       "aproximar": true,
       "destaque": false,
       "links": [
-        { "nome": "Link 1", "url": "https://s.shopee.com.br/1BOf3KrUph" },
-        { "nome": "Link 2", "url": "https://s.shopee.com.br/W8yGEHGEU" }
+        {
+          "nome": "Link 999",
+          "url": "https://s.shopee.com.br/1BOf3KrUph"
+        },
+        {
+          "nome": "Link 2",
+          "url": "https://s.shopee.com.br/W8yGEHGEU"
+        }
       ]
     },
     {
@@ -27,8 +33,14 @@
       "aproximar": true,
       "destaque": false,
       "links": [
-        { "nome": "Link 1", "url": "https://s.shopee.com.br/9fNDBJCFZi" },
-        { "nome": "Link 2", "url": "https://s.shopee.com.br/9V3mz2poO3" }
+        {
+          "nome": "Link 1",
+          "url": "https://s.shopee.com.br/9fNDBJCFZi"
+        },
+        {
+          "nome": "Link 2",
+          "url": "https://s.shopee.com.br/9V3mz2poO3"
+        }
       ]
     },
     {
@@ -40,8 +52,14 @@
       "aproximar": false,
       "destaque": false,
       "links": [
-        { "nome": "Link 1", "url": "https://s.shopee.com.br/1Li5H0VNje" },
-        { "nome": "Link 2", "url": "https://s.shopee.com.br/30qJG8fV6w" }
+        {
+          "nome": "Link 1",
+          "url": "https://s.shopee.com.br/1Li5H0VNje"
+        },
+        {
+          "nome": "Link 2",
+          "url": "https://s.shopee.com.br/30qJG8fV6w"
+        }
       ]
     },
     {
@@ -53,7 +71,10 @@
       "aproximar": true,
       "destaque": false,
       "links": [
-        { "nome": "Link", "url": "https://s.shopee.com.br/5VXeF36J2g" }
+        {
+          "nome": "Link",
+          "url": "https://s.shopee.com.br/5VXeF36J2g"
+        }
       ]
     }
   ]
